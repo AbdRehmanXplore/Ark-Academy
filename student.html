@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ark Academy Student Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar card">
+      <div class="brand">
+        <div class="brand-logo">A</div>
+        <div>
+          <h1>Ark Academy</h1>
+          <p>Student Portal · K-12</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <a class="nav-btn secondary" href="./index.html">Back to Admin Dashboard</a>
+        <span class="pill warm">14-day streak</span>
+        <div class="profile-badge">
+          <div class="avatar blue">SJ</div>
+          <div>
+            <p>Sara Johnson</p>
+            <small>Grade 9 · Spring 2026</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <article class="kpi card">
+        <p class="kpi-title">Overall progress</p>
+        <h2>88%</h2>
+        <p class="kpi-delta positive">+6% this week</p>
+      </article>
+      <article class="kpi card">
+        <p class="kpi-title">Tasks done</p>
+        <h2>24/28</h2>
+        <p class="kpi-delta">4 remaining</p>
+      </article>
+      <article class="kpi card">
+        <p class="kpi-title">Study hours</p>
+        <h2>12h</h2>
+        <p class="kpi-delta">this week</p>
+      </article>
+      <article class="kpi card">
+        <p class="kpi-title">Avg. quiz score</p>
+        <h2>91%</h2>
+        <p class="kpi-delta positive">Top 10% in class</p>
+      </article>
+    </section>
+
+    <main class="dashboard-grid">
+      <section class="card panel">
+        <div class="panel-header">
+          <h3>My courses</h3>
+        </div>
+        <ul class="student-list">
+          <li class="student-row">
+            <div class="student-main">
+              <div class="avatar blue"></div>
+              <div>
+                <p class="name">Mathematics</p>
+                <p class="meta">Chapter 7 · Algebra II</p>
+              </div>
+            </div>
+            <div class="track-wrap">
+              <div class="track"><div class="fill c1" style="width: 92%"></div></div>
+              <span>92%</span>
+            </div>
+          </li>
+          <li class="student-row">
+            <div class="student-main">
+              <div class="avatar green"></div>
+              <div>
+                <p class="name">Biology</p>
+                <p class="meta">Chapter 4 · Cell Division</p>
+              </div>
+            </div>
+            <div class="track-wrap">
+              <div class="track"><div class="fill c2" style="width: 78%"></div></div>
+              <span>78%</span>
+            </div>
+          </li>
+          <li class="student-row">
+            <div class="student-main">
+              <div class="avatar purple"></div>
+              <div>
+                <p class="name">English Literature</p>
+                <p class="meta">Unit 3 · Essay Writing</p>
+              </div>
+            </div>
+            <div class="track-wrap">
+              <div class="track"><div class="fill c5" style="width: 85%"></div></div>
+              <span>85%</span>
+            </div>
+          </li>
+          <li class="student-row">
+            <div class="student-main">
+              <div class="avatar yellow"></div>
+              <div>
+                <p class="name">World History</p>
+                <p class="meta">Chapter 9 · Industrial Era</p>
+              </div>
+            </div>
+            <div class="track-wrap">
+              <div class="track"><div class="fill c3" style="width: 70%"></div></div>
+              <span>70%</span>
+            </div>
+          </li>
+          <li class="student-row">
+            <div class="student-main">
+              <div class="avatar orange"></div>
+              <div>
+                <p class="name">Physics</p>
+                <p class="meta">Chapter 5 · Motion & Forces</p>
+              </div>
+            </div>
+            <div class="track-wrap">
+              <div class="track"><div class="fill c4" style="width: 61%"></div></div>
+              <span>61%</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card panel">
+        <div class="panel-header">
+          <h3>My AI study plan</h3>
+        </div>
+        <div class="plan-list">
+          <article class="plan-item">
+            <span class="dot yellow"></span>
+            <div>
+              <p>Focus on Physics motion problems — 3 practice sets recommended before Friday's quiz.</p>
+              <small>AI-generated · Physics · High priority</small>
+            </div>
+          </article>
+          <article class="plan-item">
+            <span class="dot green"></span>
+            <div>
+              <p>You are ready for Biology Chapter 5 — your cell division score was strong.</p>
+              <small>AI-generated · Biology · Ready to advance</small>
+            </div>
+          </article>
+          <article class="plan-item">
+            <span class="dot blue"></span>
+            <div>
+              <p>Review History Chapter 8 notes before moving to Chapter 9 — gap detected.</p>
+              <small>AI-generated · History · Review needed</small>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="card panel">
+        <div class="panel-header">
+          <h3>Today's tasks</h3>
+        </div>
+        <ul class="task-list">
+          <li><input type="checkbox" checked disabled> Math worksheet — Chapter 7</li>
+          <li><input type="checkbox" checked disabled> Biology reading — Cell Division</li>
+          <li><input type="checkbox" disabled> Physics practice set — Motion</li>
+          <li><input type="checkbox" disabled> English essay draft</li>
+          <li><input type="checkbox" disabled> History Chapter 8 review</li>
+        </ul>
+      </section>
+
+      <section class="card panel">
+        <div class="panel-header">
+          <h3>Recent quiz scores</h3>
+        </div>
+        <ul class="score-list">
+          <li><span>Math — Chapter 6 quiz</span><span class="score-pill">95%</span></li>
+          <li><span>Biology — Cell quiz</span><span class="score-pill">89%</span></li>
+          <li><span>English — Grammar test</span><span class="score-pill">84%</span></li>
+          <li><span>Physics — Forces quiz</span><span class="score-pill">72%</span></li>
+          <li><span>History — Chapter 7 test</span><span class="score-pill">81%</span></li>
+        </ul>
+      </section>
+
+      <section class="card panel full-width">
+        <div class="student-bottom-grid">
+          <div>
+            <div class="panel-header compact">
+              <h3>Study activity this week</h3>
+            </div>
+            <div class="week-grid">
+              <div><span>Mon</span><strong>3h</strong></div>
+              <div><span>Tue</span><strong>2h</strong></div>
+              <div><span>Wed</span><strong>1h</strong></div>
+              <div class="active"><span>Thu</span><strong>Now</strong></div>
+              <div><span>Fri</span><strong>-</strong></div>
+              <div><span>Sat</span><strong>-</strong></div>
+              <div><span>Sun</span><strong>-</strong></div>
+            </div>
+          </div>
+          <div>
+            <div class="panel-header compact">
+              <h3>Recent activity</h3>
+            </div>
+            <ul class="alert-list">
+              <li><span class="dot blue"></span>Completed Math Chapter 7 worksheet</li>
+              <li><span class="dot green"></span>Passed Biology quiz with 89%</li>
+              <li><span class="dot purple"></span>Started English essay draft</li>
+              <li><span class="dot yellow"></span>AI study plan updated for Physics</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
